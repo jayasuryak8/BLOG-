@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog Platform with Comments</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <h1 class="title">Blog Platform with Comments</h1>
+    <p>Build, share, and discuss blog posts in one place.</p>
+    <p>Current Time: <span id="currentTime"></span></p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Key Features</h2>
+      <ul>
+        <li>User registration, login, and authentication</li>
+        <li>Create, edit, and delete blog posts</li>
+        <li>Comment section for user interaction</li>
+        <li>Backend with RESTful APIs and database integration</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Expected Outcome</h2>
+      <p>Learn full-stack development with content management features and user interaction.</p>
+    </section>
+
+    <section class="card">
+      <h2>Demo</h2>
+      <form id="commentForm">
+        <input type="text" id="name" placeholder="Your name" />
+        <textarea id="comment" placeholder="Write a comment..."></textarea>
+        <button type="submit">Post Comment</button>
+      </form>
+      <div id="commentList"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
